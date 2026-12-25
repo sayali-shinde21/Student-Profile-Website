@@ -1,0 +1,127 @@
+
+/* Universal Selector */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Body Styling */
+body {
+    background-color: #eef2f7;
+    padding: 25px;
+}
+
+/* Element Selector */
+p {
+    color: #444;
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 12px;
+}
+
+/* Group Selector */
+h2, h3, h4 {
+    color: #303f75;
+    margin-bottom: 15px;
+}
+
+/* Header Section */
+header {
+    background-color: #172b46;
+    text-align: center;
+    padding: 30px;
+    border-radius: 12px;
+    margin-bottom: 35px;
+}
+
+/* Student Name */
+.student-name {
+    color: white;
+    margin-top: 12px;
+}
+
+/* Profile Image */
+.profile-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin: 20px auto;
+    border: 5px solid white;
+}
+
+/* Class Selector */
+.profile {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* Personal Information */
+.info-section {
+    background-color: beige;
+    padding: 30px;
+    border-radius: 12px;
+    border: 2px solid #0b3877;
+}
+
+/* Skills and Interests */
+.skills-section {
+    background-color: beige;
+    padding: 30px;
+    border-radius: 12px;
+    border: 2px solid #0b3877;
+}
+
+/* List Styling */
+ul {
+    padding-left: 25px;
+    margin-bottom: 25px;
+}
+
+li {
+    color: #444;
+    margin-bottom: 12px;
+}
+
+/* Hover Effect */
+li:hover {
+    color: #493b76;
+}
+
+/* ID Selector */
+#contact {
+    background-color: #dce6f2;
+    max-width: 1100px;
+    margin: 35px auto;
+    padding: 30px;
+    border-radius: 12px;
+    border: 2px solid #30476b;
+}
+
+/* Footer */
+footer {
+    background-color: #172b46;
+    -webkit-text-fill-color: #dce6f2;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 25px;
+}
+
+/* Responsive Design */
+@media (max-width: 700px) {
+
+    .profile {
+        grid-template-columns: 1fr;
+    }
+
+    body {
+        padding: 12px;
+    }
+
+}
